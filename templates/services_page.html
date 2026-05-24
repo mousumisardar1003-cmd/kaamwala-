@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Services</title>
+
+    <style>
+
+        body{
+            font-family:Arial;
+            background:#f5f7fb;
+            padding:40px;
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .services{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,0.08);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .icon{
+            font-size:50px;
+            margin-bottom:15px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            background:#2563eb;
+            color:white;
+            padding:12px 20px;
+            border-radius:10px;
+            text-decoration:none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>Our Services</h1>
+
+<div class="services">
+
+    <div class="card">
+        <div class="icon">👨‍🍳</div>
+        <h2>Cooking</h2>
+
+        <a href="/search/?service=Cook" class="btn">
+            View Workers
+        </a>
+    </div>
+
+    <div class="card">
+        <div class="icon">🔧</div>
+        <h2>Plumbing</h2>
+
+        <a href="/search/?service=Plumber" class="btn">
+            View Workers
+        </a>
+    </div>
+
+    <div class="card">
+        <div class="icon">🧹</div>
+        <h2>Cleaning</h2>
+
+        <a href="/search/?service=Cleaning" class="btn">
+            View Workers
+        </a>
+    </div>
+
+    <div class="card">
+        <div class="icon">💡</div>
+        <h2>Electrical</h2>
+
+        <a href="/search/?service=Electrical" class="btn">
+            View Workers
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

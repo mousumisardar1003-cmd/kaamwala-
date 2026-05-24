@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How KaamWala Works</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f8fc;
+            color: #222;
+        }
+
+        .how-it-works {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+
+        .how-it-works h1 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .steps {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .steps li {
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+            background: #fff;
+            padding: 22px;
+            margin-bottom: 18px;
+            border-radius: 14px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease;
+        }
+
+        .steps li:hover {
+            transform: translateY(-3px);
+        }
+
+        .step-number {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: #2563eb;
+            color: #fff;
+            font-weight: bold;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            margin: 0 0 6px;
+            font-size: 22px;
+        }
+
+        .step-content p {
+            margin: 0;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+            .steps li {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .how-it-works h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<section class="how-it-works">
+    <h1>How KaamWala Works</h1>
+
+    <ul class="steps">
+        <li>
+            <span class="step-number">1</span>
+            <div class="step-content">
+                <h3>Search Service</h3>
+                <p>Find trusted workers near your location.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="step-number">2</span>
+            <div class="step-content">
+                <h3>Choose Worker</h3>
+                <p>Select the best worker based on your job requirements.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="step-number">3</span>
+            <div class="step-content">
+                <h3>Book Instantly</h3>
+                <p>Confirm your booking easily in just a few clicks.</p>
+            </div>
+        </li>
+
+        <li>
+            <span class="step-number">4</span>
+            <div class="step-content">
+                <h3>Service At Home</h3>
+                <p>The worker arrives at your doorstep and completes the job.</p>
+            </div>
+        </li>
+    </ul>
+</section>
+
+</body>
+</html>

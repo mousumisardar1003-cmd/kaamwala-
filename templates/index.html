@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+{% load static %}
+{% load i18n %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KaamWala - Home Services</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<div class="container navbar">
+
+<div class="logo">KaamWala</div>
+
+<ul class="menu">
+<li><a href="#">{% trans "Home" %}</a></li>
+<li><a href="{% url 'services_page' %}">{% trans "Services" %}</a></li>
+<li><a href="{% url 'how_it_works' %}">{% trans "How It Works" %}</a></li>
+<li><a href="#">{% trans "Become a Worker" %}</a></li>
+</ul>
+
+<div class="nav-btns">
+
+{% load i18n %}
+
+<form action="{% url 'set_language' %}" method="post">
+    {% csrf_token %}
+    <input name="next" type="hidden" value="{{ request.path }}">
+
+    <select name="language" onchange="this.form.submit()">
+        <option value="en" {% if LANGUAGE_CODE == 'en' %}selected{% endif %}>English</option>
+        <option value="bn" {% if LANGUAGE_CODE == 'bn' %}selected{% endif %}>বাংলা</option>
+        <option value="hi" {% if LANGUAGE_CODE == 'hi' %}selected{% endif %}>हिंदी</option>
+    </select>
+</form>
+
+<a href="{% url 'firebase_login' %}" class="btn-outline">{% trans "Login" %}</a>
+<a href="{% url 'signup' %}" class="btn-primary">{% trans "Sign Up" %}</a>
+
+</div>
+
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<div class="container hero-box">
+
+<div class="hero-left">
+
+<h1>{% trans "Need Help?" %}<br>
+    <span>{% trans "We’re On The Way!" %}</span>
+</h1>
+
+<p>
+{% trans "Book trusted professionals for cooking, plumbing, cleaning and more – at your door in 1 to 2 hours" %}
+</p>
+
+<form method="GET" action="{% url 'search' %}">
+    <div class="search-box">
+        <input
+            type="text"
+            name="service"
+            placeholder="{% trans 'What service do you need?' %}"
+        >
+
+        <input
+            type="text"
+            name="location"
+            placeholder="{% trans 'Your location' %}"
+        >
+
+        <button type="submit" id="searchBtn">
+            {% trans "Search" %}
+        </button>
+    </div>
+</form>
+
+<div class="features">
+
+<div class="feature">⏰ {% trans "1–2 Hour On-Time Service" %}</div>
+<div class="feature">⭐ {% trans "Verified & Rated Professionals" %}</div>
+<div class="feature">💰 {% trans "Affordable Pricing" %}</div>
+</div>
+
+</div>
+
+<div class="hero-img">
+
+<img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="Worker">
+
+<div class="badge badge1">⏱ {% trans "60–120 mins" %}</div>
+<div class="badge badge2">⭐ {% trans "4.8 Rating" %}</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- Services -->
+<section class="container">
+
+<h2 class="section-title">{% trans "Popular Services" %}</h2>
+
+<div class="services">
+
+ <a href="/search/?service=Cook" class="service-link">
+<div class="card">
+<div class="icon">👨‍🍳</div>
+<h3>{% trans "Cooking" %}</h3>
+<p>Trusted home cooks</p>
+</div>
+ </a>
+
+<div class="card">
+<div class="icon">🔧</div>
+<h3>{% trans "Plumbing" %}</h3>
+<p>Repair & installation</p>
+</div>
+
+<div class="card">
+<div class="icon">🧹</div>
+<h3>{% trans "Cleaning" %}</h3>
+<p>Home & office cleaning</p>
+</div>
+
+<div class="card">
+<div class="icon">💡</div>
+<h3>{% trans "Electrical" %}</h3>
+<p>Repair & wiring</p>
+</div>
+
+<div class="card">
+<div class="icon">➕</div>
+<h3>{% trans "More Services" %}</h3>
+<p>Many more available</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- How It Works -->
+<section class="container">
+
+<h2 class="section-title">How It Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<div class="step-number">1</div>
+<h3>{% trans "Search Service" %}</h3>
+</div>
+
+<div class="step">
+<div class="step-number">2</div>
+<h3>{% trans "Get Matched" %}</h3>
+</div>
+
+<div class="step">
+<div class="step-number">3</div>
+<h3>{% trans "Confirm Booking" %}</h3>
+</div>
+
+<div class="step">
+<div class="step-number">4</div>
+<h3>{% trans "Service At Door" %}</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- Worker Section -->
+<section class="container worker">
+
+<div class="worker-box">
+
+<div>
+<h2>{% trans "Become a Trusted Worker" %}</h2>
+<p>Join thousands of professionals earning daily.</p>
+
+<ul>
+<li>✔ Flexible Work</li>
+<li>✔ Daily Payouts</li>
+<li>✔ More Earning</li>
+</ul>
+</div>
+
+<div>
+    <a href="{% url 'join_worker' %}">
+<button>{% trans "Join as a Worker" %}</button>
+    </a>
+</div>
+
+</div>
+
+</section>
+
+<!-- Stats -->
+<section class="container">
+
+<div class="stats">
+
+<div class="stat">
+<h3>{% trans "10,000+" %}</h3>
+<p>Customers</p>
+</div>
+
+<div class="stat">
+<h3>{% trans "5,000+" %}</h3>
+<p>Workers</p>
+</div>
+
+<div class="stat">
+<h3>{% trans "50+" %}</h3>
+<p>Services</p>
+</div>
+
+<div class="stat">
+<h3>{% trans "4.8★" %}</h3>
+<p>Rating</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 KaamWala. All Rights Reserved.
+</footer>
+
+<script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>

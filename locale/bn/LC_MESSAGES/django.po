@@ -1,0 +1,153 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-03 20:00+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\templates\index.html:25
+msgid "Home"
+msgstr "হোম"
+
+#: .\templates\index.html:26
+msgid "Services"
+msgstr "সার্ভিস"
+
+#: .\templates\index.html:27
+msgid "How It Works"
+msgstr "কীভাবে কাজ করে"
+
+#: .\templates\index.html:28
+msgid "Become a Worker"
+msgstr "কর্মী হন"
+
+#: .\templates\index.html:46
+msgid "Login"
+msgstr "লগইন"
+
+#: .\templates\index.html:47
+msgid "Sign Up"
+msgstr "সাইন আপ"
+
+#: .\templates\index.html:60
+msgid "Need Help?"
+msgstr "সাহায্য দরকার?"
+
+#: .\templates\index.html:61
+msgid "We’re On The Way!"
+msgstr "আমরা আসছি!"
+
+#: .\templates\index.html:65
+msgid ""
+"Book trusted professionals for cooking, plumbing, cleaning and more – at "
+"your door in 1 to 2 hours"
+msgstr "রান্না, প্লাম্বিং, পরিষ্কার করা এবং আরও অনেক কিছুর জন্য বিশ্বস্ত পেশাদারদের বুক করুন – ১ থেকে ২ ঘণ্টার মধ্যে আপনার দরজায়"
+
+#: .\templates\index.html:69
+msgid "What service do you need?"
+msgstr "আপনার কী পরিষেবা প্রয়োজন"
+
+#: .\templates\index.html:70
+msgid "Your location"
+msgstr "আপনার অবস্থান"
+
+#: .\templates\index.html:71
+msgid "Search"
+msgstr "খুঁজুন"
+
+#: .\templates\index.html:76
+msgid "1–2 Hour On-Time Service"
+msgstr "১–২ ঘণ্টার মধ্যে সঠিক সময়ে পরিষেবা"
+
+#: .\templates\index.html:77
+msgid "Verified & Rated Professionals"
+msgstr "যাচাইকৃত এবং রেটিংপ্রাপ্ত পেশাদার"
+
+#: .\templates\index.html:78
+msgid "Affordable Pricing"
+msgstr "সাশ্রয়ী মূল্য"
+
+#: .\templates\index.html:87
+msgid "60–120 mins"
+msgstr "৬০–১২০ মিনিট"
+
+#: .\templates\index.html:88
+msgid "4.8 Rating"
+msgstr "৪.৮ রেটিং"
+
+#: .\templates\index.html:98
+msgid "Popular Services"
+msgstr "জনপ্রিয় পরিষেবা"
+
+#: .\templates\index.html:104
+msgid "Cooking"
+msgstr "রান্না"
+
+#: .\templates\index.html:110
+msgid "Plumbing"
+msgstr "প্লাম্বিং"
+
+#: .\templates\index.html:116
+msgid "Cleaning"
+msgstr "পরিষ্কার"
+
+#: .\templates\index.html:122
+msgid "Electrical"
+msgstr "ইলেকট্রিক্যাল"
+
+#: .\templates\index.html:128
+msgid "More Services"
+msgstr "আরও পরিষেবা"
+
+#: .\templates\index.html:145
+msgid "Search Service"
+msgstr "পরিষেবা খুঁজুন"
+
+#: .\templates\index.html:150
+msgid "Get Matched"
+msgstr "কর্মী খুঁজে পান"
+
+#: .\templates\index.html:155
+msgid "Confirm Booking"
+msgstr "বুকিং নিশ্চিত করুন"
+
+#: .\templates\index.html:160
+msgid "Service At Door"
+msgstr "বাড়িতে পরিষেবা"
+
+#: .\templates\index.html:173
+msgid "Become a Trusted Worker"
+msgstr "বিশ্বস্ত কর্মী হন"
+
+#: .\templates\index.html:184
+msgid "Join as a Worker"
+msgstr "কর্মী হিসেবে যোগ দিন"
+
+#: .\templates\index.html:197
+msgid "10,000+"
+msgstr "১০,০০০+"
+
+#: .\templates\index.html:202
+msgid "5,000+"
+msgstr "৫,০০০+"
+
+#: .\templates\index.html:207
+msgid "50+"
+msgstr "৫০+"
+
+#: .\templates\index.html:212
+msgid "4.8★"
+msgstr "৪.৮★"

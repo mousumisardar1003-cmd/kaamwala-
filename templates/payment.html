@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f7fb;
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding:20px;
+        }
+
+        .payment-card{
+            width:100%;
+            max-width:460px;
+            background:#ffffff;
+            padding:36px;
+            border-radius:18px;
+            box-shadow:0 12px 32px rgba(0,0,0,0.08);
+        }
+
+        .payment-card h1{
+            font-size:30px;
+            color:#111827;
+            margin-bottom:8px;
+        }
+
+        .payment-card p{
+            color:#6b7280;
+            margin-bottom:26px;
+            line-height:1.6;
+        }
+
+        .payment-summary{
+            list-style:none;
+            margin-bottom:28px;
+            border:1px solid #e5e7eb;
+            border-radius:12px;
+            overflow:hidden;
+        }
+
+        .payment-summary li{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:14px 18px;
+            border-bottom:1px solid #e5e7eb;
+            font-size:15px;
+        }
+
+        .payment-summary li:last-child{
+            border-bottom:none;
+        }
+
+        .label{
+            color:#6b7280;
+        }
+
+        .value{
+            font-weight:600;
+            color:#111827;
+        }
+
+        #pay-btn{
+            width:100%;
+            border:none;
+            background:#2563eb;
+            color:white;
+            padding:15px;
+            border-radius:10px;
+            font-size:16px;
+            font-weight:600;
+            cursor:pointer;
+            transition:0.2s;
+        }
+
+        #pay-btn:hover{
+            transform:translateY(-2px);
+        }
+
+        @media(max-width:520px){
+            .payment-card{
+                padding:24px;
+            }
+
+            .payment-card h1{
+                font-size:26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="payment-card">
+        <h1>Complete Payment</h1>
+        <p>Secure your booking by completing the payment below.</p>
+
+        <ul class="payment-summary">
+            <li>
+                <span class="label">Service</span>
+                <span class="value">Worker Booking</span>
+            </li>
+            <li>
+                <span class="label">Amount</span>
+                <span class="value">₹500</span>
+            </li>
+            <li>
+                <span class="label">Status</span>
+                <span class="value">Pending</span>
+            </li>
+        </ul>
+
+        <button id="pay-btn">Pay ₹500</button>
+    </div>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+    <script>
+        var options = {
+            "key": "{{ key }}",
+            "amount": "{{ payment.amount }}",
+            "currency": "INR",
+            "name": "KaamWala",
+            "description": "Worker Booking Payment",
+            "order_id": "{{ payment.id }}",
+
+            "handler": function (response){
+                alert("Payment Successful!");
+                window.location.href = "/success/";
+            },
+
+            "theme": {
+                "color": "#2563eb"
+            }
+        };
+
+        var rzp1 = new Razorpay(options);
+
+        document.getElementById('pay-btn').onclick = function(e){
+            rzp1.open();
+            e.preventDefault();
+        };
+    </script>
+
+</body>
+</html>
